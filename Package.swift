@@ -20,7 +20,7 @@ let package = Package(
     ],
     dependencies: [
         // Mark: Dependencies Begin
-        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0-beta1"),
+        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0"),
         // Mark: Dependencies End
     ],
     // Mark: Targets
@@ -38,13 +38,13 @@ let package = Package(
         // Mark: Binary Targets
         .binaryTarget(
             name: "AATUtiq",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/Utiq.zip",
-            checksum: "5181beedc28b3867f655e5dfdfe90fa237e5782f69b48752f1b94e2addb0ff1c"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/Utiq.zip",
+            checksum: "88be2af00c84588baa5566fb10a6f355433ecaa710574a27a66dc57c071ed02d"
         ),
         .binaryTarget(
             name: "AATUTIQAdapter",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/AATUTIQAdapter.zip",
-            checksum: "2d1236314408c4a2fdf6aa8a5effe3b333570cd7e5e15816a79afc938d27e526"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/AATUTIQAdapter.zip",
+            checksum: "ea4e6fe47d1e53a13553986ca7a6541e5ecce51b9a454c455dfc1627fb528773"
         ),
     ]
 )
